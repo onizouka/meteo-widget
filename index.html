@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Météo transports</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<main>
+<h1 id="city">Météo</h1>
+<section class="panel">
+    <div class="big"><span id="temp">--°c</span></div>
+    <p id="desc">—</p>
+    <p>Vent : <span id="wind">—</span></p>
+    <p>Lever : <span id="sunrise">—</span> • Coucher : <span id="sunset">—</span></p>
+    <p>Min/Max aujourd’hui : <span id="tmin">—°C</span> / <span id="tmax">—°C</span></p>
+
+    <p class="muted" id="updated">-</p>
+</section>
+</main>
+
+<script src="meteo.js" defer></script>
+
+</body>
+</html>
